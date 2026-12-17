@@ -76,4 +76,4 @@ Other:
   - Logout
   - Privacy Policy
   - Disclaimer
-  - About Us
+  - About for all
