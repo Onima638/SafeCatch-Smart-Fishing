@@ -1,0 +1,83 @@
+USER 4: ADMINISTRATOR
+Role: System Administrator
+Registration Information:
+Name
+Phone Number
+Password
+User Role (Admin)
+Admin ID
+Authentication:
+FR-01.1 User Registration
+FR-01.2 Login with Phone & OTP (Simulate)
+Secure login
+Logout
+View and edit profile
+Change password
+Main Features:
+1. User Management
+FR-01.1 User Registration
+FR-01.2 User Login with Phone & OTP
+FR-01.3 Manage User Profiles
+View registered users.
+View user information.
+Manage user profiles.
+Identify users by their roles (Fisher, Buyer, Arat Operator).
+Monitor user registration information.
+2. Weather Update Management
+FR-02.4 Publish Weather Updates (Admin)
+Add weather updates.
+Select sea zones for weather updates.
+Publish weather information.
+Update storm warnings.
+Publish rough-sea warnings.
+Send weather alerts to users.
+3. Fishing Safety Monitoring
+FR-03.3 Send Emergency SOS with GPS Location
+FR-03.4 Notify Emergency Contacts and Coast Guard
+FR-03.5 Generate Overdue Trip Warnings
+Monitor emergency SOS alerts.
+View fisher's GPS location during emergencies.
+Monitor overdue fishing trips.
+View emergency notifications.
+Track safety-related alerts.
+4. Fishing Rules Management
+FR-04.1 View Fishing-Ban Calendar
+FR-04.2 View Restricted Fishing Zones
+FR-04.3 Receive Licence Validity Reminders
+View fishing-ban periods.
+Manage fishing-ban information.
+Update restricted fishing-zone information.
+Monitor fishing licence validity information.
+5. Auction Monitoring
+FR-05.1 Browse Live Auctions
+FR-05.2 View Catch Listings
+FR-05.4 Automatically Close Auctions
+FR-05.5 Notify Auction Winner
+View ongoing auctions.
+Monitor available fish listings.
+Monitor auction status.
+View completed auction results.
+Monitor auction winner notifications.
+6. Payment Monitoring
+FR-06.1 Make Mobile Payments (bKash/Nagad)
+FR-06.2 Confirm Payments
+FR-06.3 Generate Payment Receipts
+Monitor payment transactions.
+View payment confirmation status.
+View transaction information.
+Access payment records and receipts.
+Other:
+Admin Dashboard
+Side Menu / Navigation
+SafeCatch Company Logo / Header
+Admin Username
+User Management
+Weather Update Management
+Emergency Alert Monitoring
+Fishing Rules Management
+Auction Monitoring
+Payment Monitoring
+Logout
+Privacy Policy
+Disclaimer
+About Us

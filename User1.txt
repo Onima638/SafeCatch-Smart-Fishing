@@ -1,0 +1,87 @@
+USER 1: FISHER
+Role: Fisher
+Registration Information:
+- Name
+- Phone Number
+- Password
+- User Role (Fisher)
+Authentication:
+- FR-01.1 User Registration
+- FR-01.2 Login with Phone & OTP (Simulate)
+- FR-01.3 Manage User Profiles
+- Logout
+Main Features:
+1. User Profile & Boat Management
+- Register account.
+- Login with phone number and OTP.
+- View and edit profile information.
+- Update name, phone number and password.
+- Add and update boat information.
+- Enter boat number and boat type.
+- Add fishing licence number.
+- Update licence expiry date.
+2. Weather and Safety Alerts
+- FR-02.1 View Weather Alerts
+- FR-02.2 Storm & Rough-Sea Warnings
+- FR-02.3 Receive Push/SMS Notifications
+- View weather alerts for selected sea zones.
+- Receive dangerous weather notifications.
+3. Trip Management
+- FR-03.1 Register Fishing Trip
+- FR-03.2 Manage Trip Check-in and Check-out
+- Register fishing trips.
+- Select registered boat.
+- Enter crew members' names.
+- Enter fishing route and sea zone.
+- Set expected return time.
+- Check-in before starting a trip.
+- Check-out after returning safely.
+- View trip status.
+4. Emergency SOS
+- FR-03.3 Send Emergency SOS with GPS Location
+- FR-03.4 Notify Emergency Contacts and Coast Guard
+- Send SOS alert with one tap.
+- Share GPS location.
+- Notify emergency contacts.
+- Notify Coast Guard.
+5. Fishing Rules and Licence Guidance
+- FR-04.1 View Fishing-Ban Calendar
+- FR-04.2 View Restricted Fishing Zones
+- FR-04.3 Receive Licence Validity Reminders
+- View fishing-ban periods.
+- Check restricted fishing zones.
+- View fishing licence validity.
+- Receive licence expiry reminders.
+6. Digital Auction and Catch Listing
+- FR-05.2 View Catch Listings / List Catch
+- Add fish catch for auction.
+- Enter fish species.
+- Enter fish weight.
+- Set minimum price.
+- Set auction duration.
+- Submit catch listing.
+- View auction status.
+- View auction winner information.
+7. Market Price
+- FR-05.6 View Market Price Reference
+- Select fish species.
+- View average market prices.
+- Compare fish prices.
+- Use market price information to set a fair minimum price.
+Other:
+- Fisher Dashboard
+- Side Menu / Navigation
+- SafeCatch Company Logo / Header
+- Logged-in Username
+- Profile
+- Boat & Licence Information
+- Weather Alerts
+- Trip Management
+- Emergency SOS Button
+- Fishing Rules
+- List Catch
+- Logout
+- Privacy Policy
+- Disclaimer
+- About Us
+
