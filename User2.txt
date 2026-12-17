@@ -1,0 +1,79 @@
+USER 2: BUYER
+Role: Buyer (Wholesaler / Retailer / Restaurant Owner / Fish Purchaser)
+
+Registration Information:
+- Name
+- Phone Number
+- Password
+- User Role (Buyer)
+
+Authentication:
+- FR-01.1 User Registration
+- FR-01.2 Login with Phone & OTP (Simulate)
+- FR-01.3 Manage User Profiles
+  - Secure login with phone number and OTP
+  - Logout
+  - View and edit profile
+  - Change password
+
+Main Features:
+1. Browse Live Auctions
+- FR-05.1 Browse Live Auctions
+  - View available fish auctions
+  - View fish species
+  - View fish weight
+  - View current highest bid
+  - View remaining auction time
+  - Select an auction to view details
+
+2. Place Real-Time Bids
+- FR-05.3 Place Real-Time Bids
+  - Select an active fish auction
+  - Enter bid amount
+  - Place a bid during the active auction
+  - View current highest bid
+  - Receive confirmation after successful bidding
+  - Reject bids lower than the current highest bid
+  - Prevent bidding after auction closing
+
+3. Auction Winner Notification
+- FR-05.5 Notify Auction Winner
+  - Receive notification after winning an auction
+  - View winning fish details
+  - View final auction price
+  - Proceed to payment after winning
+
+4. Market Prices
+- FR-05.6 View Market Price Reference
+  - Select fish species
+  - View average market prices
+  - Compare prices of different fish species
+  - View market price per kilogram
+  - Use market price information before placing bids
+
+5. Payment and Settlement
+- FR-06.1 Make Mobile Payments (bKash/Nagad)
+- FR-06.2 Confirm Payments
+- FR-06.3 Generate Payment Receipts
+  - Select payment method (bKash/Nagad)
+  - View payment amount
+  - Submit payment request
+  - Receive payment confirmation
+  - View payment status
+  - Generate and view digital payment receipt
+  - View transaction ID and payment details
+
+Other:
+- Buyer Dashboard
+- Side Menu / Navigation
+  - SafeCatch Company Logo / Header
+  - Logged-in Username
+  - Browse Auctions
+  - Market Prices
+  - My Payments
+  - Auction Winner Notification
+  - Payment History
+  - Logout
+  - Privacy Policy
+  - Disclaimer
+  - About Us
