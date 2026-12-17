@@ -1,0 +1,56 @@
+USER 5: CONSUMER
+Role: Consumer (General Fish Customer)
+Registration Information:
+Name
+Phone Number
+Password
+Delivery Location (Optional)
+Authentication:
+Register account (Optional)
+Login with Phone & OTP (Simulate)
+Logout
+View and edit profile
+Change password
+Main Features:
+1. Search Fish
+Search fish by species name.
+View available fish information.
+View fish images.
+View fish availability.
+2. Browse Fish Information
+View fish species.
+View fish weight and quantity.
+View fish origin/location.
+View catch date.
+View freshness information (if available).
+3. Verify Fish Origin
+Search using catch ID or QR code.
+View fish origin information.
+View fisher and boat information (public information only).
+View fishing location or sea zone.
+View catch date and time.
+Verify fish catch records.
+4. View Market Prices
+Search by fish species.
+View current market price.
+Compare prices of different fish species.
+View average price per kilogram.
+5. Fish Information and Safety
+View fish handling information.
+View freshness-related information.
+Read fish quality and safety guidelines.
+View fishing-related information.
+Other:
+Consumer Dashboard
+Side Menu / Navigation
+SafeCatch Company Logo / Header
+Logged-in Username
+Search Fish
+Browse Fish Information
+Fish Origin Verification
+Market Prices
+Profile
+Logout
+Privacy Policy
+Disclaimer
+About Us
