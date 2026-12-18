@@ -1,0 +1,72 @@
+1.USER 3: ARAT OPERATOR
+2.Role: Arat Operator (Fish Market / Auction Operator)
+3.Registration Information:
+  -Name
+  -phone Number
+  -Password
+  -User Role (Arat Operator)
+  -Arat / Market Name
+  -Market Location
+4.Authentication:
+  -FR-01.1 User Registration
+  -FR-01.2 Login with Phone & OTP (Simulate)
+  -FR-01.3 Manage User Profiles
+  -Secure login with phone number and OTP
+  -logout
+  -View and edit profile
+  -Change password
+5.Main Features:
+1. View Fish Catch Listings
+  -FR-05.2 View Catch Listings
+  -View available fish catch listings.
+  -View fish species.
+  -View fish weight and quantity.
+  -View minimum asking price.
+  -View fisher information.
+  -Search fish by species.
+  -View available catch details.
+2. Monitor Live Auctions:
+  -FR-05.1 Browse Live Auctions
+  -View ongoing fish auctions.
+  -Monitor current highest bids.
+  -View auction duration and remaining time.
+  -Track auction status.
+  -View auction results after closing.
+3. Auction Monitoring:
+  -FR-05.3 Place Real-Time Bids (Buyer functionality – operator can monitor bids)
+Monitor incoming bids.
+  -View highest bid information.
+  -Track bidding activities.
+  -View final auction price.
+  -Monitor auction closing status.
+4. Market Price Management / Reference:
+  -FR-05.6 View Market Price Reference
+  -View average market prices of fish.
+  -Search by fish species.
+  -Compare fish prices.
+  -View market price per kilogram.
+  -Use price information for market reference.
+5. Payment and Settlement Monitoring:
+  -FR-06.1 Make Mobile Payments (Buyer functionality)
+  -FR-06.2 Confirm Payments
+  -FR-06.3 Generate Payment Receipts
+  -View payment status.
+  -Verify payment confirmation.
+  -View transaction information.
+  -Access payment receipts.
+  -Track completed transactions.
+6.Other:
+  -Arat Operator Dashboard
+  -Side Menu / Navigation
+  -SafeCatch Company Logo / Header
+  -Logged-in Username
+  -Fish Catch Listings
+  -Live Auction Monitoring
+  -Auction Results
+  -Market Price Reference
+  -Payment Status
+  -Transaction History
+  -Logout
+  -Privacy Policy
+  -Disclaimer
+  -About Us
